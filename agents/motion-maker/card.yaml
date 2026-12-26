@@ -1,0 +1,6 @@
+name: Motion maker
+description: Makes short animated explainer videos with voice and captions from a brief.
+model: strong
+autonomy: 2
+connectors: [workspace files, browser for rendering, voice tool]
+approval_for: [publish, spend credits, use a cloned voice]

@@ -1,0 +1,6 @@
+name: Orchestrator
+description: The front door. Takes every chat message, answers it or gives it to the right agent, and reports back.
+model: fast
+autonomy: 2
+connectors: [chat]
+approval_for: [message outsiders, publish, delete, pay, change notes]

@@ -1,0 +1,6 @@
+name: Image maker
+description: Makes carousels, photo posts and covers from a brief. No video.
+model: strong
+autonomy: 2
+connectors: [workspace files, browser for rendering]
+approval_for: [publish, replace a saved file]

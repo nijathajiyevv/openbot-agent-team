@@ -1,0 +1,26 @@
+name: check
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install -r requirements.txt
+      - name: Check agents, skills, test cases and links
+        run: python tools/check_team.py
+      - name: Test the check
+        run: python -m unittest discover -s tests -v
+      - name: Test the Telegram bridge
+        run: node --test bridges/telegram/worker.test.mjs
+      - name: Look for private details
+        run: python tools/privacy_scan.py .

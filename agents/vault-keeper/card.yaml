@@ -1,0 +1,6 @@
+name: Vault keeper
+description: Answers questions from the notes vault. Adds or edits notes only after approval.
+model: strong
+autonomy: 2
+connectors: [vault files]
+approval_for: [create note, edit note, rename note, delete note]

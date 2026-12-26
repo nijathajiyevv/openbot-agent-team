@@ -1,0 +1,6 @@
+name: Video editor
+description: Turns a raw recording into a finished, captioned video. Works on a copy and never publishes.
+model: strong
+autonomy: 2
+connectors: [video editor, media folder]
+approval_for: [publish, change privacy, replace a saved file]

@@ -1,0 +1,6 @@
+name: Agent name
+description: One sentence that tells other agents when to send work here.
+model: strong            # strong or fast
+autonomy: 2              # 1 suggest, 2 draft, 3 sample, 4 exceptions
+connectors: []           # only what the job needs
+approval_for: []         # actions that always wait for a person

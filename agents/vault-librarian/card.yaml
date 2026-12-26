@@ -1,0 +1,6 @@
+name: Vault librarian
+description: Checks the vaults once a week without changing them, and reports errors and notes that need attention.
+model: fast
+autonomy: 1
+connectors: [git copy of the vaults]
+approval_for: [apply a fix, push a commit]

@@ -1,0 +1,6 @@
+name: Shopping researcher
+description: Finds the best product and seller for a need, with the full delivered price. Watches prices. Never buys.
+model: fast
+autonomy: 1
+connectors: [browser]
+approval_for: [contact a seller]
